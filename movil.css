@@ -1,0 +1,172 @@
+@media (max-width: 480px) {
+
+  .fila_top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .datos_top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 15px;
+  }
+  .redes_top {
+  gap: 15px;
+  padding: 5px;
+}
+.redes_top a {
+  font-size: 15px;
+}
+  .dato_top {
+    white-space: normal;
+  }
+
+  .fila_header {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "logo logo"
+      "menu lupa";
+    row-gap: 10px;
+  }
+
+  .logo {
+    grid-area: logo;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    position: relative;
+  }
+
+  .logo_cubo {
+    position: absolute;
+    left: 10px;
+    font-size: 35px;
+    color: #f5b400;
+  }
+
+  .logo_texto {
+    text-align: center;
+    font-size: 35px;
+  }
+
+  .icono_menu {
+    grid-area: menu;
+    display: block;
+    font-size: 26px;
+    color: #f5b400;
+    margin-left: 10px;
+  }
+
+  .fila_header > a:last-child {
+    grid-area: lupa;
+    justify-self: end;
+    font-size: 22px;
+    margin-right: 10px;
+  }
+
+  .menu {
+    position: fixed;
+    top: 0;
+    left: -100%;
+    bottom: 0;
+    width: 80%;
+    max-width: 340px;
+    background-color: #333333;
+    padding-top: 80px;
+    padding-left: 35px;
+    z-index: 90;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .menu ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+  }
+
+  .menu ul li a {
+    font-size: 22px;
+    text-transform: uppercase;
+    color: #ffffff;
+  }
+
+  .menu ul li:first-child a {
+    color: #f5b400;
+  }
+
+  .btn_cerrar_menu {
+    display: block;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: #f5b400;
+    font-size: 26px;
+    cursor: pointer;
+  }
+
+  .portada {
+    padding-top: 80px;
+    height: 460px;
+  }
+
+  .contenido_portada {
+    padding-top: 0;
+  }
+
+  .titulo_portada {
+    font-size: 32px;
+  }
+
+  .texto_portada {
+    max-width: 100%;
+  }
+
+  .grid_servicios {
+    grid-template-columns: 1fr;
+  }
+
+  .grid_historia {
+    grid-template-columns: 1fr;
+  }
+
+  .historia_imagen {
+    order: -1;
+  }
+
+  .fila_footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+.fila_footer_bottom {
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .footer_redes {
+    justify-content: center;
+  }
+  #menuMovil ul li a .fa-angle-down {
+    display: none;
+  }
+
+  #menuMovil ul li a .icono_movil {
+    display: inline-block;
+    margin-left: 130px;
+    font-size: 18px;
+    color: #ffffff;
+  }
+}
